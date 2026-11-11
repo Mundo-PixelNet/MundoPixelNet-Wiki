@@ -164,12 +164,12 @@ Completar una Raid haciendo daño al Jefe tiene recompensas, que varían mucho d
 
 | Tier | Recompensas                                                        |
 | ---- | ------------------------------------------------------------------ |
-| 1 🔸 | 200 XP de Pase • 2000₽ • 1 Token de Gatcha Raid • 200 Esencias     |
-| 2 🔸 | 400 XP de Pase • 3500₽ • 1 Token de Gatcha Raid • 350 Esencias     |
-| 3 🔸 | 600 XP de Pase • 5000₽ • 2 Token de Gatcha Raid • 500 Esencias     |
-| 4 🔸 | 800 XP de Pase • 7500₽ • 2 Token de Gatcha Raid • 750 Esencias     |
-| 5 🔸 | 1000 XP de Pase • 10.000₽ • 3 Token de Gatcha Raid • 900 Esencias  |
-| 6 🔸 | 2000 XP de Pase • 15.000₽ • 5 Token de Gatcha Raid • 1000 Esencias |
+| 1 🔸 | 200 XP de Pase • 2000₽ • 1 Token de Gatcha Raid • 100 Esencias     |
+| 2 🔸 | 400 XP de Pase • 3500₽ • 1 Token de Gatcha Raid • 200 Esencias     |
+| 3 🔸 | 600 XP de Pase • 5000₽ • 2 Token de Gatcha Raid • 400 Esencias     |
+| 4 🔸 | 800 XP de Pase • 6000₽ • 2 Token de Gatcha Raid • 600 Esencias     |
+| 5 🔸 | 1000 XP de Pase • 7000₽ • 3 Token de Gatcha Raid • 750 Esencias  |
+| 6 🔸 | 1500 XP de Pase • 8000₽ • 3 Token de Gatcha Raid • 800 Esencias |
 
 ***
 
