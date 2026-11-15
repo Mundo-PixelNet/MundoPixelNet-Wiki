@@ -1,11 +1,5 @@
 # ⚔️ Ranked
 
-{% hint style="danger" %}
-**ENTRADA OBSOLETA**
-Este contenido pertenece a una versión anterior del servidor y puede estar obsoleta. Avisaremos cuando estas
-funciones vuelvan a funcionar y actualizaremos esta entrada.
-{% endhint %}
-
 **El servidor de Cobblemon ofrece un sistema de combates sofisticado llamado Ranked**. Este sistema permite que los combates sean mucho más divertidos. En esta entrada de la Wiki se explicará cómo funciona el sistema, los comandos, consejos y más.
 
 ## 🥊 Ladders Competitivas
@@ -15,7 +9,7 @@ Actualmente existen **4 Ladders**. Estas son:
 > * Random Battle
 > * Random Doubles
 > * Singles (6v6)
-> * Champions VGC
+> * **Champions VGC**
 
 <details>
 
@@ -25,17 +19,17 @@ Una Ladder es un Formato competitivo que funciona a través de un sistema de pun
 
 </details>
 
-Estas 4 Ladders tienen su propio sistema de puntuación independiente _(estilo Pokémon Showdown)_. Pero **solo Champions VGC contiene recompensas.**
+Estas 4 Ladders tienen su propio sistema de puntuación independiente _(estilo Pokémon Showdown)_. Normalmente **solo Champions VGC contiene recompensas**, pero comprueba las demás Ladders por si tienen recompensas.
 
 **Puedes acceder al menú de Ranked usando el comando `/ranked`**. Desde este menú podrás acceder a las 4 Ladders anteriores, además de ver tus estadísticas y más.
 
-![](../../.gitbook/assets/ranked-menu.png)
+![](../../images/rankeds/ranked1.png)
 
 ## 🔎 Buscar Partida
 
 Para buscar partida de una Ladder específica deberás primero seleccionarla en el menú de `/ranked`. Después, podrás hacer **clic en el botón verde de "Buscar partida"**.
 
-![](../../.gitbook/assets/ranked-buscarPartida.png)
+![](../../images/rankeds/ranked2.png)
 
 Dependiendo del formato puede que no te una a la cola porque tu equipo no cumple los requisitos. Lee el mensaje de error para saber cuál es el problema.
 
@@ -47,32 +41,18 @@ Para el formato Random no hace falta equipo, se asigna uno aleatorio. Por lo que
 
 **Champions VGC es el formato oficial que usa el servidor para los torneos y competiciones más importantes**. Esto no significa que sea el único formato jugable. Siempre habrá Torneos de varios tipos.
 
-Esta Ladder es la única que contiene recompensas y rangos dependiendo de la puntuación alcanzada.
+### 🐲 Regulación M-C
 
-### ⏰ Temporadas
-
-| Temporada               | Fechas                  |
-| ----------------------- | ----------------------- |
-| Temporada 0 _(Balance)_ | 29/04/2025 - 07/05/2025 |
-
-### 🐲 Regulación M-A
-
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><strong>Regulación M-A</strong></td><td>Lista de Pokémon permitidos</td><td><a href="https://web-view.app.pokemonchampions.jp/battle/pages/events/rs177501629259kmzbny/es/pokemon.html">https://web-view.app.pokemonchampions.jp/battle/pages/events/rs177501629259kmzbny/es/pokemon.html</a></td><td data-object-fit="fill"><a href="https://news.pokemon-home.com/es/page/banner/7_1773200273_82971775450954.jpg">https://news.pokemon-home.com/es/page/banner/7_1773200273_82971775450954.jpg</a></td></tr></tbody></table>
+El formato actual es Regulación M-C. [Más información aquí](https://www.wikidex.net/wiki/Reglamento_M-C)
 
 ### 🎁 Rangos y Recompensas
-
-Dependiendo de la puntuación alcanzada, el jugador recibirá un Rango de las Rankeds.
-
-{% hint style="warning" %}
-De momento, estos Rangos no se muestran fuera de las Rankeds. Pronto añadiremos una forma de visualizar tu Rango, como una Tag en tu nombre
-{% endhint %}
 
 Existen 2 tipos de Recompensas que se pueden otorgar durante una Temporada Competitiva. Además, puedes consultar las recompensas dentro de la Ladder de Champions VGC al hacer clic en la Master Ball.
 
 * **Recompensas por Hitos:** Se entregan al completar ciertos desafíos como número de victorias, puntuación alcanzada, etc.
 * **Recompensas de Fin de Temporada:** Dependiendo del rango alcanzado, en el momento que acabe una Temporada Competitiva recibirás ciertas recompensas. Cada una mejor que la anterior.
 
-![](../../.gitbook/assets/ranked-rangosRecompensas.png)
+![](../../images/rankeds/ranked3.png)
 
 ## 🤼 Duelos entre jugadores
 

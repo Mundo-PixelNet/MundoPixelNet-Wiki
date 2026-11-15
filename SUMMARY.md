@@ -16,6 +16,7 @@
 
 ## FUNCIONES
 
+* [⚔️ Ranked](cobblemon/ranked/ranked.md)
 * [💥 Raids](cobblemon/raids/raids.md)
 * [☘️ Safari](cobblemon/safari/safari.md)
 * [💘 Crianza](cobblemon/crianza/crianza.md)
