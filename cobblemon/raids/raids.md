@@ -26,13 +26,31 @@ Dependiendo de la Tier, la lista de Pokémon que aparecen cambia. Todos tienen l
 {% endtab %}
 
 {% tab title="6 🔸" %}
-![Lista de Pokémon en Tier 6](../../images/raids/tier6_13112026.png)
+![Lista de Pokémon en Tier 6](../../images/raids/tier6_28112026.png)
 
 > _Los Pokémon <mark style="color:$danger;">en rojo</mark> son Pokémon destacados temporalmente. Su probabilidad es algo más baja al ser más especiales._
 {% endtab %}
 {% endtabs %}
 
 En esta sección se recopilarán todos los cambios que se hagan a la lista de Pokémon.
+
+<details>
+
+<summary>Cambios: 28/11/2026</summary>
+
+### Tier 6 🔸
+
+```diff
++ Tapu Koko
++ Tapu Bulu
++ Tapu Fini
++ Tapu Lele
+- Tornadus
+- Thundurus
+- Landorus
+```
+
+</details>
 
 <details>
 
