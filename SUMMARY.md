@@ -23,7 +23,7 @@
 
 ## POKÉMON
 
-* [✨ Legendarios](cobblemon//legendarios/legendarios.md)
+* [✨ Legendarios](cobblemon/legendarios/legendarios.md)
 * [📲 Pokédex](pokemondecobblemon/README.md)
   * [👾 Abyssect](pokemondecobblemon/abyssect/abyssect.md)
   * [🐛 Hollownet](pokemondecobblemon/hollownest/hollownest.md)
