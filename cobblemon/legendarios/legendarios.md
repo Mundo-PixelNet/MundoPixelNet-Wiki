@@ -28,14 +28,14 @@ En este ejemplo, solo el Jugador 1 y Jugador 3 están en un bioma donde puede ap
 | :-: | :-: |
 | **Tipos** | ![Tipo psíquico](../../.gitbook/assets/tipo_psiquico.png) ![Tipo volador](../../.gitbook/assets/tipo_volador.png) |
 | **Bioma** | (Minecraft) Océano profundo/Deep Ocean |
-| **Momento del día** | Cualquiera |
+| **Momento del día** | ![Noche](../../images/cobblemon/legendarios/noche.png) Noche |
 
 ### Ho-Oh
 | **Artwork** | ![Artwork de Ho-Oh](../../images/cobblemon/legendarios/Ho-Oh.png) |
 | :-: | :-: |
 | **Tipos** | ![Tipo fuego](../../.gitbook/assets/tipo_fuego.png) ![Tipo volador](../../.gitbook/assets/tipo_volador.png) |
 | **Bioma** | (Minecraft) Cerezal/Cherry Groove |
-| **Momento del día** | Cualquiera |
+| **Momento del día** | ![Día](../../images/cobblemon/legendarios/dia.png) Día |
 
 ### Kyogre
 | **Artwork** | ![Artwork de Kyogre](../../images/cobblemon/legendarios/Kyogre.png) |
