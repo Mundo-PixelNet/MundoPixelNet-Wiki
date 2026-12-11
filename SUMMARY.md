@@ -1,6 +1,6 @@
 # Table of contents
 
-* [👋 ¡Bienvenido a la Wiki!](README.md)
+* [🔒 Cierre](README.md)
 * [✍️ Contribuir](contribuir.md)
 * [⚙️ Launcher Universo PokéNet](instalacion/launcher.md)
 * [📁 Modrinth](instalacion/cobblemon/modrinth.md)
